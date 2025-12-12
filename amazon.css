@@ -1,0 +1,333 @@
+/* ================================
+   GLOBAL RESET
+==================================*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* ================================
+   NAVBAR
+==================================*/
+.navbar {
+    height: 60px;
+    background-color: #0F1111;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.nav-logo {
+    height: 50px;
+    width: 100px;
+}
+
+.logo {
+    background-image: url(amazon_logo.png);
+    height: 50px;
+    width: 100px;
+    background-size: cover;
+}
+
+/* Hover Border */
+.border {
+    border: 2px solid transparent;
+    padding: 4px 9px;
+}
+
+.border:hover {
+    border: 1.5px solid white;
+}
+
+/* Location Section */
+.add-first {
+    color: #cccccc;
+    font-size: 0.85rem;
+    margin-left: 15px;
+}
+
+.add-sec {
+    color: white;
+    font-size: 1rem;
+    margin-left: 3px;
+}
+
+.add-icon {
+    display: flex;
+}
+
+/* Search Bar */
+.nav-srch {
+    background-color: white;
+    display: flex;
+    width: 500px;
+    height: 40px;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.nav-srch:hover {
+    border: 2px solid orange;
+}
+
+.srch-select {
+    background-color: #f3f3f3;
+    width: 60px;
+    border: none;
+    text-align: center;
+}
+
+.srch-input {
+    flex: 1;
+    border: none;
+    font-size: 1rem;
+    padding-left: 10px;
+    outline: none;
+}
+
+.srch-icon {
+    width: 50px;
+    background-color: #febd68;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: black;
+    font-size: 1.3rem;
+}
+
+/* Account texts */
+span {
+    font-size: 12px;
+}
+
+.nav-first {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* Cart */
+.nav-cart i {
+    font-size: 28px;
+}
+
+.nav-cart {
+    font-size: 15px;
+    font-weight: bold;
+}
+
+/* ================================
+   PANEL (MENU BAR)
+==================================*/
+.panel {
+    background-color: #222f3d;
+    height: 40px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.panel-option {
+    width: 70%;
+    font-size: 16px;
+}
+
+.panel-option p {
+    display: inline-block;
+    margin-left: 15px;
+    padding: 5px;
+    border: 2px solid transparent;
+}
+
+.panel-option p:hover {
+    border: 1.5px solid white;
+    border-radius: 4px;
+}
+
+.panel-deal {
+    font-weight: bold;
+}
+
+/* Mobile dropdown */
+.panel-option.active {
+    display: block;
+    position: absolute;
+    width: 100%;
+    top: 100px;
+    left: 0;
+    padding: 10px;
+    background: #222f3d;
+}
+
+.panel-option.active p {
+    display: block;
+    margin: 12px 0;
+}
+
+/* ================================
+   HERO SECTION
+==================================*/
+.hero-sec {
+    background-image: url(book.jpg);
+    height: 350px;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+
+.hero-msg {
+    background-color: white;
+    padding: 10px;
+    font-size: 16px;
+    width: 85%;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.hero-msg a {
+    color: #2162A1;
+    cursor: pointer;
+}
+
+/* ================================
+   SHOP SECTION (PRODUCT BOXES)
+==================================*/
+.shop-sec {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    background-color: #68e4acbb;
+    padding: 30px 0;
+}
+
+.box {
+    height: 400px;
+    width: 23%;
+    background-color: #fff;
+    border-radius: 5px;
+    margin-bottom: 25px;
+    transition: 0.3s;
+    padding: 20px 0;
+}
+
+.box:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.4);
+}
+
+.box-img {
+    height: 300px;
+    background-size: cover;
+    background-position: center;
+    margin: 15px 0;
+}
+
+.box-content {
+    padding: 0 15px;
+}
+
+.shop-btn {
+    color: #2162A1;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* ================================
+   FOOTER
+==================================*/
+footer {
+    margin-top: 30px;
+}
+
+.foot-panel1 {
+    height: 50px;
+    background-color: #37475a;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.foot-panel2 {
+    background-color: #222f3d;
+    display: flex;
+    justify-content: space-evenly;
+    color: white;
+    padding: 30px 0;
+}
+
+.foot-panel2 ul a {
+    display: block;
+    font-size: 14px;
+    margin: 10px 0;
+    color: #dddddd;
+}
+
+.foot-panel3 {
+    background-color: #222f3d;
+    height: 70px;
+    display: flex;
+    border-top: 1px solid white;
+    justify-content: center;
+    align-items: center;
+}
+
+.foot-panel4 {
+    background-color: #0F1111;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.notice a {
+    margin: 0 10px;
+}
+
+/* ================================
+   RESPONSIVE DESIGN
+==================================*/
+
+/* Tablets */
+@media (max-width: 900px) {
+    .nav-srch {
+        width: 300px;
+    }
+    .box {
+        width: 45%;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        height: auto;
+        padding-bottom: 10px;
+        justify-content: space-between;
+    }
+
+    .nav-srch {
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    .panel-option {
+        display: none;
+    }
+
+    .box {
+        width: 90%;
+    }
+
+    .panel {
+        padding: 0 10px;
+    }
+}
